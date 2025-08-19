@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Jane Doe - Portfolio</title>
+    <link rel="stylesheet" href="./style.css"/>
+    <script src="./script.js"></script>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav>
+      <div id="home">
+        <div class="profile_name">
+          Yuri Lourenço
+          <div class="contact_info">
+            <img src="html_finalprojimages/envelope.png" alt="https://icons8.com/icon/124377/circled-envelope"/>
+            lourenco99yuri@gmail.com
+        </div>
+        <div style="clear:both;"></div>
+        <div class="contact_info">
+          <img src="html_finalprojimages/phone.png" alt="https://icons8.com/icon/124377/circled-envelope"/>
+          +5571992895634
+
+        </div>
+        </div>
+        <div class="topdiv">
+          <a class="topmenu" href="#about-me">About Me</a>
+          <a class="topmenu" href="#skills">Skills</a>
+          <a class="topmenu" href="#projects">Projects</a>
+          <a class="topmenu" href="#recommendations">Recommendation</a>
+          <!-- Add the links for Skills, Projects and Recommendation here -->
+
+        </div>
+      </div>    
+    </nav>
+
+    <!-- About Me -->
+    <section id="about-me" class="container">
+      <div>
+        <img src="html_finalprojimages\cartoon-629_256.gif" class="profile_image"/>
+      </div>
+
+      <div>
+          <h1>
+            Hi, I'm Yuri Lourenço! <img src="html_finalprojimages/waving-hand.png" width="70px"/>
+          </h1>
+          <p>
+            I am a full stack developer with 2 years of experience in both application and presentation layers.
+            I have worked on applications and microservices deployed on IBM Cloud. 
+            I am an avid user of IBM Watson Services and have worked on Watson Assistant, NLU, Sentiment analyzer to name a few.
+          </p>
+      </div>
+    </section>
+              
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div style="clear:both;"></div>
+
+      <div class="all_skills">
+        <div class="skill">
+          <img src="html_finalprojimages/html5.png"/>
+          <h6>HTML</h6>
+          <p>2 years experience</p>
+        </div>  
+
+        <div class="skill">
+          <img src="html_finalprojimages/js.jpeg"/>
+          <h6>JavaScript</h6>
+          <p>3 years experience</p>
+        </div>  
+        
+        <div class="skill">
+          <img src="html_finalprojimages\node.png"/>
+          <h6>Node</h6>
+          <p>2 years experience</p>
+        </div>  
+        <div class="skill">
+          <img src="html_finalprojimages\react.png"/>
+          <h6>React</h6>
+          <p>2 years experience</p>
+        </div> 
+        <div class="skill">
+          <img src="html_finalprojimages\CSS3.png"/>
+          <h6>CSS</h6>
+          <p>2 years experience</p>
+        </div> 
+
+         <div class="skill">
+          <img src="html_finalprojimages\docker-mark-blue.png"/>
+          <h6>Docker</h6>
+          <p> 1 year experience</p>
+        </div> 
+        <div class="skill">
+          <img src="html_finalprojimages\Next.js.png"/>
+          <h6>Next.js</h6>
+          <p> 1 year experience</p>
+        </div> 
+        <div class="skill">
+          <img src="html_finalprojimages\Nest.js.png"/>
+          <h6>Nest.js</h6>
+          <p> 1 year experience</p>
+        </div> 
+  
+        <!-- Add more skills here -->
+
+      </div>
+    </section>
+          
+    <!-- Projects -->
+    <section class="projects" id="projects">
+      <h2>
+        Projects
+      </h2>
+      <div style="clear:both;"></div>
+
+        <div id="projects-container" class="projects-container">
+          <div class="project-card">
+            <h3> clothes ecommerce</h3>
+            <ul>
+              <li>Developed a local ecommerce that allows sell of clothes and fashion items utilizing stripe to enabling payments</li>
+            </ul>
+          </div>
+          <hr>
+          <div class="project-card">
+            <h3>Recipe-book</h3>
+            <ul>
+              <li>Developed an ai recipe-book created by inference using Azure Ai oficial client @azure-rest/ai-inference and AzureKeyCredential for Authentication </li>
+            </ul>
+          </div>
+          <hr>
+          <div class="project-card">
+            <h3>Invoice Issuer Microservices Platform</h3>
+            <ul>
+              <li>
+                built a distributed microservices-based platform for issuing and delivering electronic invoices (NFe), following clean architecture principles and event-driven communication.
+
+
+              </li>
+              <li>
+                Each microservice was developed with NestJS and Hexagonal Architecture, ensuring clear separation of concerns, scalability, and testability. The system handles invoice creation, tax calculation, PDF generation, email delivery, and activity logging.
+
+
+              </li>
+              <li>
+                🧩 Main Features:
+
+        Independent services for Auth, Users, Invoice, Tax Calculation, PDF Generation, Notifications, and Audit Logs
+
+        Event-driven communication using RabbitMQ (e.g., invoice.created, invoice.taxed, invoice.pdf.generated)
+
+        PDF generation using Puppeteer or PDFKit, stored in an S3-compatible bucket with MinIO
+
+        Automated email delivery via SMTP (Mailhog)
+
+        JWT-based authentication with access/refresh token system
+
+        Audit trail stored in MongoDB for event logging and traceability
+
+        
+              </li>
+              <li>
+                💡 Technical Highlights:
+
+        Fully containerized with Docker Compose
+
+        Designed with Hexagonal Architecture (Ports & Adapters) and Domain-Driven Design (DDD lite)
+
+        Unit-tested use cases with mocked ports for isolation
+
+        OpenAPI (Swagger) documentation per service for development and onboarding
+
+        Clean and scalable project structure ready for production
+              </li>
+            </ul>
+          </div>
+    </div>
+    </section>
+    <div style="clear:both;"></div>
+
+    <!-- Recommendations -->
+    <section id="recommendations">
+      <h2>Recommendations</h2>
+      <div style="clear:both;"></div>
+      <div class="all_recommendations" id="all_recommendations">
+        <div class="recommendation">
+          <span>&#8220;</span>
+          Working with Yuri was an incredible experience. He learns quickly, has impressive technical skills in backend development with NestJS, and is always proactive in suggesting improvements. A true team player with strong leadership potential.
+          <span>&#8221;</span>
+        </div>
+        <div class="recommendation">
+          <span>&#8220;</span>
+         Yuri has an analytical mindset and a natural curiosity that set him apart. He masters modern full stack technologies and is always willing to collaborate, share knowledge, and grow with the team.
+          <span>&#8221;</span>
+        </div>
+        <div class="recommendation">
+          <span>&#8220;</span>
+          Yuri stands out not only for his technical expertise with TypeScript, Next.js, and PostgreSQL, but also for his positive attitude and focus on delivering value. He has product vision, leadership traits, and great growth potential.
+          <span>&#8221;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommendation Form -->
+    <section id="contact">
+      <div class="flex_center">
+        <fieldset>
+          <legend class="introduction">Leave a Recommendation</legend>          
+          <input type="text" placeholder="Name (Optional)"> <br/>
+          <textarea id="new_recommendation" cols="500" rows="10" placeholder="Message"></textarea>
+          <div class="flex_center">
+            <button id="recommend_btn" onclick="addRecommendation()">Submit</button>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+
+    <div class="iconbutton">
+      <a href="#home">
+       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="white" width="63px">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+       </svg>
+      </a>
+    </div>
+
+    <div class="popup" id="popup" class="flex_center">
+      <img src="html_finalprojimages/checkmark--outline.svg"/>
+      <h3>Thanks for sharing your recommedation</h3>
+      <button onclick="showPopup(false)">Ok</button>
+    </div>
+  </body>
+</html>
